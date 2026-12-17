@@ -1,5 +1,10 @@
 # Faustian Fabricator
 
+> **This repository has moved.** The Faustian Fabricator now lives in the
+> [`faustian-fabricator/`](https://github.com/StephenFluin/stephens-factorio-mods/tree/main/faustian-fabricator)
+> folder of [StephenFluin/stephens-factorio-mods](https://github.com/StephenFluin/stephens-factorio-mods), with its
+> full history. This repository is archived and no longer updated.
+
 A Factorio mod for Factorio 2.0 and 2.1. The Faustian Fabricator is a cursed 3x3 machine that levels up over time, trading power for ever-greater output.
 
 ## Releasing
